@@ -11,7 +11,7 @@ Laborocto consists of the following eight research programs:
 - **[[ALL-INCLUSIVE?]]** – Cohesion and exclusion in work-life change  
 - **[[Labor Market Inclusion in Theory and Practice]]**
 - **[[Work-related Adverse Social Behaviors]]** – Psychosocial and organizational determinants and health risks  
-- **[[Employment Contracts and Job Insecurity]]** – Unionization, working conditions, work attitudes, and health  
+- **[[NOWSTARS]]** Employment Contracts and Job Insecurity – Unionization, working conditions, work attitudes, and health  
 - **[[PWR]]** – Non-standard Employment and Effects on health, work, and family life in Sweden  2019-2026
 - **[[Structural Change – Consequences and Policy Responses]]**
 - **[[Swedish Labour Mobility Lab]]** – Structural change and mobility frictions on regional labour markets  
