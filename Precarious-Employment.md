@@ -1,4 +1,4 @@
-**Precarious Employment (PE)** is a multidimensional concept used to describe forms of employment that deviate from secure, stable, and adequately protected jobs. It is usually understood as synonymous to low [[employment quality]] The concept has gained increasing attention in [[Labor Research]], [[Occupational Health]], and [[Social Policy]] due to its links with inequality, worker vulnerability, and adverse health outcomes.
+**Precarious Employment (PE)** is a multidimensional concept used to describe forms of employment that deviate from secure, stable, and adequately protected jobs. It is usually understood as synonymous to low [[employment quality]]. The concept has gained increasing attention in [[Labor Research]], [[Occupational Health]], and [[Social Policy]] due to its links with inequality, worker vulnerability, and adverse health outcomes.
 
 ## Definition 
 
