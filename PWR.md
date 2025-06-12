@@ -6,14 +6,14 @@ This program  international group of researchers studying **non-standard and pre
 
 ## 🎯 Project Description
 
-The ever-changing economic environment, technological advancements, weakening of trade unions, and evolving [labor law]s have contributed to the rise of **non-standard work arrangements** (NSWAs). These include temporary contracts, gig work, part-time employment, and self-employment under precarious conditions.
+The ever-changing economic environment, technological advancements, weakening of trade unions, and evolving [labor laws](labor-law) have contributed to the rise of **non-standard work arrangements** (NSWAs). These include temporary contracts, gig work, part-time employment, and self-employment under precarious conditions.
 
 This program addresses key **research challenges** in evaluating the consequences of NSWAs and aims to:
 
 - **Deepen understanding** of how NSWAs affect individuals, families, and communities
 - Investigate how these work arrangements contribute to **inequalities** in the [work environment], health, and well-being
 - **Identify and evaluate initiatives** that mitigate the negative effects of NSWAs
-- **Enhance workers’ ability** to participate in society, exercise [empowerment], and live healthy lives
+- **Enhance workers’ ability** to participate in society, exercise [empowerment](empowerment), and live healthy lives
 
 ---
 
@@ -21,7 +21,7 @@ This program addresses key **research challenges** in evaluating the consequence
 
 The program uses **multiple methods**:
 - Quantitative, qualitative, and review studies
-- [Participatory research]
+- [Participatory research](Participatory-research)
 - Cross-country comparisons
 
 It is organized into three major work packages:
