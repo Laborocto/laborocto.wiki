@@ -19,7 +19,7 @@ New to Laborocto? Begin with these foundational pages:
 ## 📚 Core Topics
 
 Explore key research areas and frameworks:
-
+- 💼 [[Swedish Standard Industrial Classification system]] - SNI
 - 💼 [[Precarious Employment]] – Definition, dimensions, measurement
 - 🧑‍🔧 [[Non-standard Employment]] – Gig work, agency jobs, zero-hour contracts
 - 🏭 [[Occupational Classifications]] – SSYK, ISCO, and sectoral mappings
