@@ -10,6 +10,11 @@ It is used to classify companies and workplaces by the type of activity they car
 
 ---
 
+## Laborocto resources.  
+There i a lot of resources regarding this in [variables-help repo](https://github.com/Laborocto/variables-help/tree/main/industry%20codes%20SNI). 
+
+---
+
 ## Structure
 
 SNI is hierarchical, with multiple levels of detail:
