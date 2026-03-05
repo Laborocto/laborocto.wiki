@@ -50,3 +50,4 @@ Code, data standards, and templates developed or curated by Laborocto:
 
 - [Forte – Swedish Research Council for Health, Working Life and Welfare](https://forte.se)  
 - [Laborocto Project Page (Stockholm University)](https://www.su.se/english/research/research-projects/laborocto)
+- [SINGS – Swedish Interdisciplinary Graduate School in register-based research](https://ki.se/en/imm/education/doctoral-education-at-imm/swedish-interdisciplinary-graduate-school-in-register-based-research-sings)
